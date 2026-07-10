@@ -1,7 +1,64 @@
 ---
-title: "quarto-website"
+title: "Vitória Yumi Uetuki Nicoleti"
 ---
 
-This is a Quarto website.
+::: {.hero}
+::: {.hero-text}
+# Vitória Yumi Uetuki Nicoleti
 
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
+PhD student in neuroscience at the Okinawa Institute of Science and Technology (OIST), with an interdisciplinary background connecting computational methods, biomolecular systems, and brain science.
+
+<div class="hero-links">
+  <a href="https://github.com/viyuetuki">GitHub</a>
+  <a href="https://scholar.google.com/citations?user=S1vqFzEAAAAJ&hl=pt-BR">Google Scholar</a>
+  <a href="https://orcid.org/0009-0007-2523-5219">ORCID</a>
+</div>
+:::
+
+![Portrait of Vitória Yumi Uetuki Nicoleti](images/vitoria-github.jpg){.profile-photo}
+:::
+
+## About
+
+Vitória Yumi Uetuki Nicoleti is a PhD student at OIST in Okinawa, Japan. Her public profiles describe a strong interest in neuroscience and interdisciplinarity, and her recent work reflects that combination across computational biology, image analysis, applied mathematics, and neuro-related modeling.
+
+Before beginning her doctoral studies, she graduated from Ilum School of Science at CNPEM in Brazil. In a CNPEM feature about her move to Japan, she explains that Ilum helped expand her path in neuroscience by bringing computing and mathematics into her research formation.
+
+## Research Interests
+
+- Neuroscience
+- Computational approaches to biological systems
+- Image-based analysis of biomolecular condensates
+- Mathematical and numerical modeling
+- Interdisciplinary scientific training
+
+## Selected Publications
+
+1. "A fuzzy numerical framework for inverse problems with gamma-parameter optimization via optuna" (2026).
+2. "Exploring deep learning in phage discovery and characterization" (*Virology*, 2025).
+3. "A computational pipeline for image-based statistical analysis of biomolecular condensates dynamics using morphological descriptors" (*Scientific Reports*, 2025).
+4. "Estudo do comportamento das membranas neuronais: pela modelagem de Hodgkin-Huxley" (2025).
+5. "Automatic crystal identification for crystallography: a comparison between direct methods and artificial intelligence strategies" (*bioRxiv*, 2024).
+
+## Academic Path
+
+- Current position: PhD Student, Okinawa Institute of Science and Technology (OIST)
+- Location: Okinawa, Japan
+- Academic identifier: ORCID `0009-0007-2523-5219`
+- Public academic metrics on Google Scholar: 7 citations, h-index 1
+
+## Featured Interview
+
+CNPEM profiled Vitória in an interview about her transition from Ilum to doctoral study in Japan:
+
+[Ilum graduate gains admission to a PhD program in Neuroscience in Japan](https://cnpem.br/en/egressa-da-ilum-conquista-vaga-para-doutorado-em-neurociencia-no-japao/)
+
+The article highlights her interest in cellular and molecular mechanisms of neurological diseases, therapeutic strategies, and computational approaches within neuroscience.
+
+## References
+
+- GitHub profile: <https://github.com/viyuetuki>
+- Google Scholar profile: <https://scholar.google.com/citations?user=S1vqFzEAAAAJ&hl=pt-BR>
+- LinkedIn profile: <https://jp.linkedin.com/in/vitória-yumi-uetuki-nicoleti-6aa14924b>
+- CNPEM interview: <https://cnpem.br/en/egressa-da-ilum-conquista-vaga-para-doutorado-em-neurociencia-no-japao/>
+- ORCID: <https://orcid.org/0009-0007-2523-5219>
