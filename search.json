@@ -2,9 +2,51 @@
   {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "quarto-website",
+    "title": "Vitória Yumi Uetuki Nicoleti",
     "section": "",
-    "text": "This is a Quarto website.\nTo learn more about Quarto websites visit https://quarto.org/docs/websites."
+    "text": "PhD student in neuroscience at the Okinawa Institute of Science and Technology (OIST), with an interdisciplinary background connecting computational methods, biomolecular systems, and brain science.\n\nGitHub Google Scholar ORCID\n\n\n\n\n\nPortrait of Vitória Yumi Uetuki Nicoleti"
+  },
+  {
+    "objectID": "index.html#about",
+    "href": "index.html#about",
+    "title": "Vitória Yumi Uetuki Nicoleti",
+    "section": "About",
+    "text": "About\nVitória Yumi Uetuki Nicoleti is a PhD student at OIST in Okinawa, Japan. Her public profiles describe a strong interest in neuroscience and interdisciplinarity, and her recent work reflects that combination across computational biology, image analysis, applied mathematics, and neuro-related modeling.\nBefore beginning her doctoral studies, she graduated from Ilum School of Science at CNPEM in Brazil. In a CNPEM feature about her move to Japan, she explains that Ilum helped expand her path in neuroscience by bringing computing and mathematics into her research formation."
+  },
+  {
+    "objectID": "index.html#research-interests",
+    "href": "index.html#research-interests",
+    "title": "Vitória Yumi Uetuki Nicoleti",
+    "section": "Research Interests",
+    "text": "Research Interests\n\nNeuroscience\nComputational approaches to biological systems\nImage-based analysis of biomolecular condensates\nMathematical and numerical modeling\nInterdisciplinary scientific training"
+  },
+  {
+    "objectID": "index.html#selected-publications",
+    "href": "index.html#selected-publications",
+    "title": "Vitória Yumi Uetuki Nicoleti",
+    "section": "Selected Publications",
+    "text": "Selected Publications\n\n“A fuzzy numerical framework for inverse problems with gamma-parameter optimization via optuna” (2026).\n“Exploring deep learning in phage discovery and characterization” (Virology, 2025).\n“A computational pipeline for image-based statistical analysis of biomolecular condensates dynamics using morphological descriptors” (Scientific Reports, 2025).\n“Estudo do comportamento das membranas neuronais: pela modelagem de Hodgkin-Huxley” (2025).\n“Automatic crystal identification for crystallography: a comparison between direct methods and artificial intelligence strategies” (bioRxiv, 2024)."
+  },
+  {
+    "objectID": "index.html#academic-path",
+    "href": "index.html#academic-path",
+    "title": "Vitória Yumi Uetuki Nicoleti",
+    "section": "Academic Path",
+    "text": "Academic Path\n\nCurrent position: PhD Student, Okinawa Institute of Science and Technology (OIST)\nLocation: Okinawa, Japan\nAcademic identifier: ORCID 0009-0007-2523-5219\nPublic academic metrics on Google Scholar: 7 citations, h-index 1"
+  },
+  {
+    "objectID": "index.html#featured-interview",
+    "href": "index.html#featured-interview",
+    "title": "Vitória Yumi Uetuki Nicoleti",
+    "section": "Featured Interview",
+    "text": "Featured Interview\nCNPEM profiled Vitória in an interview about her transition from Ilum to doctoral study in Japan:\nIlum graduate gains admission to a PhD program in Neuroscience in Japan\nThe article highlights her interest in cellular and molecular mechanisms of neurological diseases, therapeutic strategies, and computational approaches within neuroscience."
+  },
+  {
+    "objectID": "index.html#references",
+    "href": "index.html#references",
+    "title": "Vitória Yumi Uetuki Nicoleti",
+    "section": "References",
+    "text": "References\n\nGitHub profile: https://github.com/viyuetuki\nGoogle Scholar profile: https://scholar.google.com/citations?user=S1vqFzEAAAAJ&hl=pt-BR\nLinkedIn profile: https://jp.linkedin.com/in/vitória-yumi-uetuki-nicoleti-6aa14924b\nCNPEM interview: https://cnpem.br/en/egressa-da-ilum-conquista-vaga-para-doutorado-em-neurociencia-no-japao/\nORCID: https://orcid.org/0009-0007-2523-5219"
   },
   {
     "objectID": "about.html",
