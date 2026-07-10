@@ -1,1 +1,1 @@
-Sitemap: https://igorsdub.github.io/quarto-website/sitemap.xml
+Sitemap: https://viyuetuki.github.io/quarto-website-vyun/sitemap.xml
